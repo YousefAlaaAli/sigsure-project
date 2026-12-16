@@ -1,0 +1,6 @@
+.vscode/ 
+backend/.env 
+backend/__pycache__/ 
+*.pyc 
+sigsure/build/ 
+sigsure/.dart_tool/ 
